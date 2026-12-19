@@ -1,0 +1,149 @@
+{
+  "documents": 101,
+  "runs_by_machine": [
+    {
+      "host": "169.254.24.187",
+      "books": 1
+    },
+    {
+      "host": "4345560d7fad",
+      "books": 1
+    },
+    {
+      "host": "5b06c7cc76f0",
+      "books": 101
+    },
+    {
+      "host": "Gaayathris-MacBook-Air.local",
+      "books": 3
+    },
+    {
+      "host": "af84f4369026",
+      "books": 3
+    },
+    {
+      "host": "ip-172-31-29-182",
+      "books": 100
+    },
+    {
+      "host": "udc-aw37-1",
+      "books": 101
+    }
+  ],
+  "last_processed": [
+    {
+      "_id": "pg1013.txt",
+      "author": "H. G. Wells",
+      "bucket": "public-kmd4af",
+      "language": "English",
+      "runs": [
+        {
+          "host": "Gaayathris-MacBook-Air.local",
+          "at": "2026-11-02 01:21:23.250000"
+        },
+        {
+          "host": "Gaayathris-MacBook-Air.local",
+          "at": "2026-11-02 01:22:37.106000"
+        },
+        {
+          "host": "ip-172-31-29-182",
+          "at": "2026-11-02 02:27:08.877000"
+        },
+        {
+          "host": "udc-aw37-1",
+          "at": "2026-11-09 20:54:09.111000",
+          "job": "22718076_1"
+        },
+        {
+          "host": "udc-aw37-1",
+          "at": "2026-11-09 20:58:00.944000",
+          "job": "22718612_1"
+        },
+        {
+          "host": "af84f4369026",
+          "at": "2026-11-17 04:28:33.086000"
+        },
+        {
+          "host": "5b06c7cc76f0",
+          "at": "2026-11-17 04:29:23.118000"
+        },
+        {
+          "host": "4345560d7fad",
+          "at": "2026-11-17 04:41:52.786000"
+        }
+      ],
+      "title": "The First Men in the Moon",
+      "unique_words": 7202,
+      "vocabulary_ratio": 0.1034,
+      "word_count": 69650,
+      "llm_analysis": {
+        "summary": "Mr. Cavor discovers a substance that makes objects invisible to gravity, leading him to create a sphere that allows humans to travel to the moon.",
+        "genre": "science fiction",
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "at": "2026-11-09 20:58:00.944000"
+      }
+    },
+    {
+      "_id": "pg996.txt",
+      "author": "Miguel de Cervantes Saavedra",
+      "bucket": "public-kmd4af",
+      "language": "English",
+      "runs": [
+        {
+          "host": "ip-172-31-29-182",
+          "at": "2026-11-02 02:27:34.179000"
+        },
+        {
+          "host": "udc-aw37-1",
+          "at": "2026-11-09 21:19:21.360000",
+          "job": "22718612_101"
+        },
+        {
+          "host": "5b06c7cc76f0",
+          "at": "2026-11-17 04:30:04.229000"
+        }
+      ],
+      "title": "Don Quixote",
+      "unique_words": 15574,
+      "vocabulary_ratio": 0.0359,
+      "word_count": 433304,
+      "llm_analysis": {
+        "summary": "- Setting: Set in Spain, particularly around the 16th century.\n- Main Characters: Don Quixote, a mad knight, and Sancho Panza, his loyal squire.\n- Plot Summary: Don Quixote, inspired by medieval chivalry stories, decides to ride off as a knight and falls in love with Dulcinea, a woman he believes to be a princess. However, he encounters numerous comedic and tragic misadventures, including battles with windmills, enchanted objects, and misunderstandings.",
+        "genre": "historical fiction",
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "at": "2026-11-09 21:19:21.360000"
+      }
+    },
+    {
+      "_id": "pg98.txt",
+      "author": "Charles Dickens",
+      "bucket": "public-kmd4af",
+      "language": "English",
+      "runs": [
+        {
+          "host": "ip-172-31-29-182",
+          "at": "2026-11-02 02:27:33.795000"
+        },
+        {
+          "host": "udc-aw37-1",
+          "at": "2026-11-09 21:19:19.995000",
+          "job": "22718612_100"
+        },
+        {
+          "host": "5b06c7cc76f0",
+          "at": "2026-11-17 04:30:03.704000"
+        }
+      ],
+      "title": "A Tale of Two Cities",
+      "unique_words": 9698,
+      "vocabulary_ratio": 0.07,
+      "word_count": 138490,
+      "llm_analysis": {
+        "summary": "Jerry Cruncher, a young messenger at Tellson's Bank, receives a mysterious package containing a letter from Mr. Jarvis Lorry, a lawyer. Intrigued, Jerry decides to investigate.",
+        "genre": "mystery",
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "at": "2026-11-09 21:19:19.995000"
+      }
+    }
+  ]
+}
