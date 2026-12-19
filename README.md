@@ -2,7 +2,7 @@
 
 This repository contains some of the coursework, specifically the labs, from DS 2022 at the University of Virginia (Fall 2026). 
 
-Over the course of the semester, I went from shell scripts on my laptop to a cloud data pipeline in this class. The finished pipeline stores 100 Project Gutenberg books in Amazon S3, analyzes them on EC2, AWS Lambda, and UVA's HPC cluster (GPU language-model summaries), keeps the results in MongoDB Atlas, and serves them through a public REST API. The pipeline is also containerized using Docker.
+Over the course of the semester, I went from shell scripts on my laptop to a cloud data pipeline in this class. The finished pipeline stores 100 Project Gutenberg books in Amazon S3, analyzes them on EC2, AWS Lambda, and UVA's HPC cluster (GPU language-model summaries), keeps the results in MongoDB Atlas, and serves them through a public REST API. The analysis portion is also containerized using Docker.
 
 Each folder is one lab. The lab write-ups and some starter code came from the course. The scripts, queries, configuration and written answers described below are mine.
 
