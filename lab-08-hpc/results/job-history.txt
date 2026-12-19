@@ -1,0 +1,316 @@
+JobID           JobName        NodeList  Partition    Account      User      State               Start    Elapsed 
+------------ ---------- --------------- ---------- ---------- --------- ---------- ------------------- ---------- 
+22517234     ood_vscode   udc-aw32-12c1 interacti+     ds2022    kmd4af CANCELLED+ 2026-11-05T14:36:21   00:27:40 
+22517234.ba+      batch   udc-aw32-12c1                ds2022            CANCELLED 2026-11-05T14:36:21   00:27:41 
+22717277_1    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af     FAILED 2026-11-09T15:43:53   00:00:09 
+22717277_1.+      batch      udc-aw37-1                ds2022               FAILED 2026-11-09T15:43:53   00:00:09 
+22717277_1.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:43:53   00:00:09 
+22717630_1    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af     FAILED 2026-11-09T15:48:03   00:00:15 
+22717630_1.+      batch      udc-aw37-1                ds2022               FAILED 2026-11-09T15:48:03   00:00:15 
+22717630_1.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:48:03   00:00:15 
+22718076_1    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:53:56   00:00:15 
+22718076_1.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:53:56   00:00:15 
+22718076_1.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:53:56   00:00:15 
+22718612_1    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_1.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_1.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_2    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_2.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_2.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_3    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_3.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_3.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_4    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_4.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_4.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:57:48   00:00:15 
+22718612_5    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:59:04   00:00:14 
+22718612_5.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:14 
+22718612_5.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:14 
+22718612_6    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_6.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_6.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_7    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_7.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_7.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_8    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_8.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_8.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T15:59:04   00:00:15 
+22718612_9    summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_9.+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_9.+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_10   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_10+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_10+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_11   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_11+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_11+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:15 
+22718612_12   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:00:41   00:00:16 
+22718612_12+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:16 
+22718612_12+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:00:41   00:00:16 
+22718612_13   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:02:26   00:00:17 
+22718612_13+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:17 
+22718612_13+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:17 
+22718612_14   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_14+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_14+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_15   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_15+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_15+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_16   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_16+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_16+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:02:26   00:00:15 
+22718612_17   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_17+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_17+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_18   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_18+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_18+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_19   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_19+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_19+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:15 
+22718612_20   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:05:48   00:00:16 
+22718612_20+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:16 
+22718612_20+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:05:48   00:00:16 
+22718612_21   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_21+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_21+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_22   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_22+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_22+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_23   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:06   00:00:15 
+22718612_23+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:15 
+22718612_23+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:15 
+22718612_24   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_24+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_24+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_25   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_25+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_25+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:06   00:00:16 
+22718612_26   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_26+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_26+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_27   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:45   00:00:15 
+22718612_27+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:15 
+22718612_27+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:15 
+22718612_28   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_28+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_28+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_29   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_29+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_29+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_30   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:45   00:00:15 
+22718612_30+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:15 
+22718612_30+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:15 
+22718612_31   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_31+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_31+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:08:45   00:00:16 
+22718612_32   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_32+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_32+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_33   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:16 
+22718612_33+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:16 
+22718612_33+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:16 
+22718612_34   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_34+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_34+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_35   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_35+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_35+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_36   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_36+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_36+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_37   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_37+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_37+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_38   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_38+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_38+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:17 
+22718612_39   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:07   00:00:18 
+22718612_39+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:18 
+22718612_39+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:07   00:00:18 
+22718612_40   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_40+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_40+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_41   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:16 
+22718612_41+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:16 
+22718612_41+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:16 
+22718612_42   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_42+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_42+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_43   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:18 
+22718612_43+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:18 
+22718612_43+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:18 
+22718612_44   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_44+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_44+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_45   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_45+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_45+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_46   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:18 
+22718612_46+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:18 
+22718612_46+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:18 
+22718612_47   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_47+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_47+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:11:49   00:00:17 
+22718612_48   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:18 
+22718612_48+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:18 
+22718612_48+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:18 
+22718612_49   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_49+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_49+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_50   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_50+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_50+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_51   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_51+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_51+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_52   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_52+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_52+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_53   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_53+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_53+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:17 
+22718612_54   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:18 
+22718612_54+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:18 
+22718612_54+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:18 
+22718612_55   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:13:13   00:00:16 
+22718612_55+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:16 
+22718612_55+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:13:13   00:00:16 
+22718612_56   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_56+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_56+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_57   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_57+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_57+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_58   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_58+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_58+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_59   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_59+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_59+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_60   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_60+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_60+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_61   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_61+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_61+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:18 
+22718612_62   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_62+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_62+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_63   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_63+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_63+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:14:51   00:00:17 
+22718612_64   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_64+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_64+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_65   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_65+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_65+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_66   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_66+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_66+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_67   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_67+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_67+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_68   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:16 
+22718612_68+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:16 
+22718612_68+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:16 
+22718612_69   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_69+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_69+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_70   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_70+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_70+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_71   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_71+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_71+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:02   00:00:17 
+22718612_72   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_72+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_72+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_73   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_73+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_73+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_74   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_74+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_74+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_75   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_75+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_75+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_76   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_76+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_76+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_77   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_77+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_77+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_78   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_78+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_78+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_79   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_79+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_79+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:16:32   00:00:16 
+22718612_80   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_80+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_80+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_81   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_81+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_81+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_82   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_82+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_82+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_83   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_83+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_83+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_84   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_84+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_84+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_85   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_85+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_85+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_86   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_86+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_86+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:16 
+22718612_87   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_87+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_87+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:17:25   00:00:17 
+22718612_88   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_88+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_88+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_89   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_89+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_89+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_90   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_90+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_90+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_91   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_91+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_91+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_92   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_92+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_92+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_93   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_93+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_93+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_94   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_94+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_94+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:17 
+22718612_95   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_95+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_95+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:18:10   00:00:16 
+22718612_96   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_96+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_96+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_97   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:19:06   00:00:15 
+22718612_97+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:15 
+22718612_97+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:15 
+22718612_98   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_98+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_98+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_99   summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:19:06   00:00:17 
+22718612_99+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:17 
+22718612_99+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:17 
+22718612_100  summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_10+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_10+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:16 
+22718612_101  summarize      udc-aw37-1    gpu-mig     ds2022    kmd4af  COMPLETED 2026-11-09T16:19:06   00:00:17 
+22718612_10+      batch      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:17 
+22718612_10+     extern      udc-aw37-1                ds2022            COMPLETED 2026-11-09T16:19:06   00:00:17 

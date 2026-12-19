@@ -1,0 +1,6 @@
+INFO Running Qwen/Qwen2.5-1.5B-Instruct on cuda
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 35370.24it/s]
+INFO pg10148.txt: historical fiction, 5.1 s
+INFO Successfully connected to MongoDB Atlas
+INFO Successfully disconnected from MongoDB Atlas
+Summarized pg10148.txt in 5.1 s on udc-aw37-1
